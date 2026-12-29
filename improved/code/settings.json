@@ -1,0 +1,58 @@
+{
+  "_note": "Every open choice of the build, with its place in the report (Ransbotham, Kiron, Gerbert and Reeves 2017, MIT Sloan Management Review and BCG). Printed page numbers. Change a value here, never in the code.",
+  "input_file": "respondents.csv",
+  "columns": {
+    "_place": "The real file is not public and its column names are not known: map them here.",
+    "id": "resp_id",
+    "org": "org_id",
+    "status": "status",
+    "adoption": "q_ai_adoption",
+    "weight": "weight"
+  },
+  "complete_value": "complete",
+  "answer_codes": {
+    "_place": "Figure 6, page 5: 'What is the level of AI adoption in your organization?', five answers in the figure's left-to-right order. Codes outside this map and blanks count as no answer.",
+    "1": "extensive",
+    "2": "some",
+    "3": "pilots",
+    "4": "plans",
+    "5": "no_plans"
+  },
+  "answer_labels": {
+    "extensive": "AI is extensively incorporated in processes and offerings",
+    "some": "AI is incorporated in some processes and offerings",
+    "pilots": "Has one or more AI pilot projects",
+    "plans": "Has not adopted AI but plans to do so in the future",
+    "no_plans": "Has not adopted AI and has no plans to do so"
+  },
+  "groups": {
+    "_place": "Figure 6, page 5: ADOPTION, PILOT(S), NO ADOPTION.",
+    "ADOPTION": ["extensive", "some"],
+    "PILOTS": ["pilots"],
+    "NO_ADOPTION": ["plans", "no_plans"]
+  },
+  "sample_filter": {
+    "value": "all",
+    "options": "all | complete_only",
+    "place": "About the Research, page 2: no screen or exclusion is named."
+  },
+  "response_base": {
+    "value": "answered",
+    "options": "answered | all_in_sample",
+    "place": "Figure 6, page 5: five bars that add to 100, no don't-know or blank segment."
+  },
+  "unit": {
+    "value": "respondent",
+    "options": "respondent | one_per_org",
+    "place": "Figures 1 to 12 print 'Percentage of respondents' (pages 3 to 14); the question asks about 'your organization' and the text speaks of companies (pages 1 and 5)."
+  },
+  "weights": {
+    "value": "none",
+    "options": "none | weighted (uses columns.weight)",
+    "place": "No weighting is stated anywhere in the report."
+  },
+  "rounding": {
+    "value": "whole_percent_half_up",
+    "place": "Figure 6 prints whole percents."
+  }
+}

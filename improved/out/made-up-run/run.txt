@@ -1,0 +1,8 @@
+input: respondents.csv
+sample_filter: all
+response_base: answered
+unit: respondent
+weights: none
+records after filter and unit: 3047
+answered: 2882; no answer (blank or outside the code map): 165
+incorporated in some: 14.642609 percent; extensively: 7.217210 percent

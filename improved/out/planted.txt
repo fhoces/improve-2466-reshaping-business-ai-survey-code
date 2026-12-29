@@ -1,0 +1,9 @@
+CAUGHT	wrong filter: partial respondents kept under complete_only	14 checks failed
+CAUGHT	wrong base: blanks and don't-know kept in the base under 'answered'	45 checks failed
+CAUGHT	wrong answer coding: codes 1 and 2 swapped	14 checks failed
+CAUGHT	wrong unit: one_per_org ignored	10 checks failed
+CAUGHT	wrong grouping: pilots counted in ADOPTION	8 checks failed
+CAUGHT	wrong weight: weight column ignored when weighted	8 checks failed
+CAUGHT	wrong merge key: blank organization ids merged into one organization	2 checks failed
+CAUGHT	wrong order: one record per organization taken before the completion filter	1 checks failed
+8 of 8 planted errors caught

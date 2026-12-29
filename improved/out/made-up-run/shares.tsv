@@ -1,0 +1,9 @@
+item	label	count	share_percent	rounded
+no_plans	Has not adopted AI and has no plans to do so	870	30.187370	30
+plans	Has not adopted AI but plans to do so in the future	792	27.480916	27
+pilots	Has one or more AI pilot projects	590	20.471895	20
+some	AI is incorporated in some processes and offerings	422	14.642609	15
+extensive	AI is extensively incorporated in processes and offerings	208	7.217210	7
+ADOPTION	group of Figure 6		21.859820	22
+PILOTS	group of Figure 6		20.471895	20
+NO_ADOPTION	group of Figure 6		57.668286	58

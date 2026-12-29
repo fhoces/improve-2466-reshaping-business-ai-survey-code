@@ -1,0 +1,65 @@
+PASS	tiny default extensive	ours 10.000000 hand 10.000000
+PASS	tiny default some	ours 30.000000 hand 30.000000
+PASS	tiny default pilots	ours 20.000000 hand 20.000000
+PASS	tiny default plans	ours 20.000000 hand 20.000000
+PASS	tiny default no_plans	ours 20.000000 hand 20.000000
+PASS	tiny default ADOPTION	ours 40.000000 hand 40.000000
+PASS	tiny default PILOTS	ours 20.000000 hand 20.000000
+PASS	tiny default NO_ADOPTION	ours 40.000000 hand 40.000000
+PASS	tiny complete_only extensive	ours 12.500000 hand 12.500000
+PASS	tiny complete_only some	ours 25.000000 hand 25.000000
+PASS	tiny complete_only pilots	ours 25.000000 hand 25.000000
+PASS	tiny complete_only plans	ours 25.000000 hand 25.000000
+PASS	tiny complete_only no_plans	ours 12.500000 hand 12.500000
+PASS	tiny complete_only ADOPTION	ours 37.500000 hand 37.500000
+PASS	tiny complete_only PILOTS	ours 25.000000 hand 25.000000
+PASS	tiny complete_only NO_ADOPTION	ours 37.500000 hand 37.500000
+PASS	tiny all_in_sample extensive	ours 8.333333 hand 8.333333
+PASS	tiny all_in_sample some	ours 25.000000 hand 25.000000
+PASS	tiny all_in_sample pilots	ours 16.666667 hand 16.666667
+PASS	tiny all_in_sample plans	ours 16.666667 hand 16.666667
+PASS	tiny all_in_sample no_plans	ours 16.666667 hand 16.666667
+PASS	tiny all_in_sample ADOPTION	ours 33.333333 hand 33.333333
+PASS	tiny all_in_sample PILOTS	ours 16.666667 hand 16.666667
+PASS	tiny all_in_sample NO_ADOPTION	ours 33.333333 hand 33.333333
+PASS	tiny one_per_org extensive	ours 0.000000 hand 0.000000
+PASS	tiny one_per_org some	ours 25.000000 hand 25.000000
+PASS	tiny one_per_org pilots	ours 25.000000 hand 25.000000
+PASS	tiny one_per_org plans	ours 25.000000 hand 25.000000
+PASS	tiny one_per_org no_plans	ours 25.000000 hand 25.000000
+PASS	tiny one_per_org ADOPTION	ours 25.000000 hand 25.000000
+PASS	tiny one_per_org PILOTS	ours 25.000000 hand 25.000000
+PASS	tiny one_per_org NO_ADOPTION	ours 50.000000 hand 50.000000
+PASS	tiny weighted extensive	ours 18.181818 hand 18.181818
+PASS	tiny weighted some	ours 27.272727 hand 27.272727
+PASS	tiny weighted pilots	ours 18.181818 hand 18.181818
+PASS	tiny weighted plans	ours 18.181818 hand 18.181818
+PASS	tiny weighted no_plans	ours 18.181818 hand 18.181818
+PASS	tiny weighted ADOPTION	ours 45.454545 hand 45.454545
+PASS	tiny weighted PILOTS	ours 18.181818 hand 18.181818
+PASS	tiny weighted NO_ADOPTION	ours 36.363636 hand 36.363636
+PASS	made-up default extensive independent count	ours 7.217210 independent 7.217210 (n=208 of 2882)
+PASS	made-up default some independent count	ours 14.642609 independent 14.642609 (n=422 of 2882)
+PASS	made-up default pilots independent count	ours 20.471895 independent 20.471895 (n=590 of 2882)
+PASS	made-up default plans independent count	ours 27.480916 independent 27.480916 (n=792 of 2882)
+PASS	made-up default no_plans independent count	ours 30.187370 independent 30.187370 (n=870 of 2882)
+PASS	made-up default shares add to 100	sum 100.000000000
+PASS	made-up default groups add to 100	sum 100.000000000
+PASS	made-up complete_only extensive independent count	ours 7.182525 independent 7.182525 (n=194 of 2701)
+PASS	made-up complete_only some independent count	ours 14.550167 independent 14.550167 (n=393 of 2701)
+PASS	made-up complete_only pilots independent count	ours 20.807108 independent 20.807108 (n=562 of 2701)
+PASS	made-up complete_only plans independent count	ours 27.212144 independent 27.212144 (n=735 of 2701)
+PASS	made-up complete_only no_plans independent count	ours 30.248056 independent 30.248056 (n=817 of 2701)
+PASS	made-up complete_only shares add to 100	sum 100.000000000
+PASS	made-up complete_only groups add to 100	sum 100.000000000
+PASS	made-up one_per_org records	ours 2724 independent 2724
+PASS	made-up complete_only then one_per_org records	ours 2525 independent 2525
+PASS	made-up shape	more than 3,000 rows, 112 countries, 21 industries, over two thirds outside the United States
+PASS	run_all on made-up file	exit 0
+PASS	stop on missing file	STOP: input file not found: <temp>/nowhere/respondents.csv
+PASS	stop on missing column	STOP: missing columns in <temp>/bad/respondents.csv: ['q_ai_adoption']
+PASS	printed bars to printed group NO_ADOPTION	ours 54 printed 54
+PASS	printed bars to printed group PILOTS	ours 23 printed 23
+PASS	printed bars to printed group ADOPTION	ours 23 printed 23
+PASS	printed bars add to 100	sum 100
+64 of 64 checks passed

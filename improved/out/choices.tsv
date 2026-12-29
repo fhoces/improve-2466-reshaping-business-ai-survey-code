@@ -1,0 +1,10 @@
+choice	default	options	place in the report
+sample_filter	all	all | complete_only	About the Research, page 2: no screen or exclusion is named
+response_base	answered	answered | all_in_sample	Figure 6, page 5: five bars add to 100, no don't-know or blank segment
+answer_codes	1 extensive, 2 some, 3 pilots, 4 plans, 5 no plans; other codes and blanks are no answer	any map	Figure 6, page 5: question and five answers; the real codes are not known
+unit	respondent	respondent | one_per_org	Figures 1 to 12, pages 3 to 14: "Percentage of respondents"; the question asks about "your organization"
+weights	none	none | weighted	no weighting is stated anywhere in the report
+rounding	whole percents, half up	none	Figure 6, page 5, prints whole percents
+groups	ADOPTION = extensive + some; PILOTS = pilots; NO ADOPTION = plans + no plans	none	Figure 6, page 5, group labels
+column names	resp_id, org_id, status, q_ai_adoption, weight	any map	not known; mapped in settings.json
+order of steps	status filter, then one record per organization (first in file order, a blank organization id is its own organization), then the response base	none	not stated; filter first keeps an organization whose first respondent is partial. Under one_per_org, a respondent who gave no answer still stands for the organization under the default order (2,579 answered on the made-up file; 2,590 if the record kept is the first one that answered)

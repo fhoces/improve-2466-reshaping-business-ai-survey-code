@@ -1,0 +1,13 @@
+resp_id,org_id,country,industry,org_size,role,status,q_ai_adoption,weight
+1,O1,United States,Financial services,10000+,Executive,complete,2,1.0
+2,O1,United States,Financial services,10000+,Manager,complete,1,2.0
+3,O2,Germany,Manufacturing,1000-9999,Analyst,complete,3,1.0
+4,O3,India,Technology,100-999,Manager,partial,2,1.0
+5,O4,Brazil,Retail,10000+,Executive,complete,4,0.5
+6,,Japan,Health care,<100,Analyst,complete,5,1.0
+7,O5,France,Energy,1000-9999,Manager,complete,,1.0
+8,O6,China,Technology,10000+,Executive,complete,9,1.0
+9,O7,United Kingdom,Media,100-999,Manager,complete,4,1.5
+10,O8,Canada,Public sector,1000-9999,Analyst,partial,5,1.0
+11,O2,Germany,Manufacturing,1000-9999,Executive,complete,2,1.0
+12,O9,Australia,Consumer goods,<100,Manager,complete,3,1.0

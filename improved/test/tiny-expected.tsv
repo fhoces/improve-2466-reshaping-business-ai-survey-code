@@ -1,0 +1,6 @@
+case	extensive	some	pilots	plans	no_plans	ADOPTION	PILOTS	NO_ADOPTION	how computed by hand
+default	10	30	20	20	20	40	20	40	all 12 rows; rows 7 (blank) and 8 (code 9) out of the base; 10 answered: some rows 1,4,11; extensive 2; pilots 3,12; plans 5,9; no plans 6,10
+complete_only	12.5	25	25	25	12.5	37.5	25	37.5	rows 4 and 10 (partial) dropped; 8 answered: some 1,11; extensive 2; pilots 3,12; plans 5,9; no plans 6
+all_in_sample	8.333333	25	16.666667	16.666667	16.666667	33.333333	16.666667	33.333333	base 12 rows including the blank and the code 9
+one_per_org	0	25	25	25	25	25	25	50	first record of each organization: rows 2 (O1) and 11 (O2) dropped, row 6 (blank org) kept; 8 answered: some 1,4; pilots 3,12; plans 5,9; no plans 6,10
+weighted	18.181818	27.272727	18.181818	18.181818	18.181818	45.454545	18.181818	36.363636	answered weight 11: some 1+1+1; extensive 2; pilots 1+1; plans 0.5+1.5; no plans 1+1
