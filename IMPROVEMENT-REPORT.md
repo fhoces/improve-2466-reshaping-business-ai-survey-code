@@ -5,8 +5,8 @@
 | Study | Reshaping Business With Artificial Intelligence: Closing the Gap Between Ambition and Action |
 | Authors | Sam Ransbotham, David Kiron, Philipp Gerbert and Martin Reeves, 2017 |
 | Version used | Fall 2017 research report, MIT Sloan Management Review in collaboration with The Boston Consulting Group, PDF linked from https://sloanreview.mit.edu/projects/reshaping-business-with-artificial-intelligence/ (22 pages) |
-| Census score before | 3 of 7: method described (a survey stated as the one step, with the sample, the response base and the exclusions unprinted); survey responses not published |
-| Census score after | 4 of 7: code for the chain to the main result, written from the report; mark "our code, never run on the authors' data" |
+| Census score before | 2 of 6: method described (a survey stated as the one step, with the sample, the response base and the exclusions unprinted); survey responses not published |
+| Census score after | 3 of 6: code for the chain to the main result, written from the report; mark "our code, never run on the authors' data" |
 | Date | 28 December 2026 |
 | Done by | Claude Opus 5.5, under the census project's improvement protocol |
 | Cost | 3.19 dollars at API list prices: 1.56 for the searches, the code and its checks and 1.63 for the second check and this repository |
